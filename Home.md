@@ -5,7 +5,7 @@
 # THIS WIKI IS OUTDATED, THIS INSTALLATION WONT WORK
 
 Important thing I have to explain
-`deno install --allow-all -f --reload https://raw.githubusercontent.com/Nasafrasa/nootils-Remapper-Setup/main/setup/rm_setup_nootils.ts`
+`deno install --allow-all -f --reload https://raw.githubusercontent.com/Nasafrasa/nootils-Remapper-Setup/main/setup/nootils_setup.ts`
 
 The all around modchart helper that contains functions and utilities created by the community.
 
