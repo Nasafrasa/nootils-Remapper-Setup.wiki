@@ -1,6 +1,3 @@
-
-# THIS WIKI IS OUTDATED, THESE EXAMPLES WONT MAKE SENSE
-
 ### Shapes
 
 #### Triangle
